@@ -11,6 +11,7 @@
 
 # ver1_src
 * 破壊的代入をやめてLensを使う。  
+* かなり強引にrules7HS.txt, unavoidableHS.txtを読み込んでいる。  
 
 .  
 .  
