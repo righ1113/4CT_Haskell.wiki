@@ -10,15 +10,22 @@
 .  
 
 # ver1_src
-* 破壊的代入をやめる。  
+* 破壊的代入をやめてLensを使う。  
 
 .  
 .  
 
 # Tips
 ## Lens
-### リンク（新しいタブで開いてください）
+`Lens`とは、タプルやリストやレコードに対しgetterやsetterを提供するものである。  
+* 参考記事（新しいタブで開いてください）  
 <a href="http://myuon-myon.hatenablog.com/entry/20121228/1356708483" target="_blank">Lensで行こう！ - Just $ A sandbox</a>  
 <a href="http://fumieval.hatenablog.com/entry/2014/02/01/222350" target="_blank">Lensを使うぜ！ - モナドとわたしとコモナド</a>  
 
 ## 大域脱出
+C言語は`return`文を使って、どこでも大域脱出できる。  
+ver0_srcでは`MaybeT`で実現していた。  
+ver1_srcではアルゴリズムを工夫して、大域脱出を使わないようにした。  
+
+.  
+.  
