@@ -25,8 +25,16 @@
 
 ## 大域脱出
 C言語は`return`文を使って、どこでも大域脱出できる。  
-ver0_srcでは`MaybeT`で実現していた。  
-ver1_srcではアルゴリズムを工夫して、大域脱出を使わないようにした。  
+
+* ver0_srcでは`MaybeT`で実現していた。  
+* ver1_srcではアルゴリズムを工夫して、大域脱出を使わないようにした。  
+以下の関数を使用した。  
+```haskell
+-- 参考記事：https://mkotha.hatenadiary.org/entry/20110430/1304122048
+myLoop :: (accT -> a -> (accT -> b) -> b) -> (accT -> b) -> accT -> [a] -> b
+myLoop _ g acc []     = g acc
+myLoop f g acc (x:xs) = f acc x $ \acc' -> myLoop f g acc' xs
+```
 
 .  
 .  
