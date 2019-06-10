@@ -16,6 +16,12 @@
 .  
 .  
 
+# ver2src
+* stackでおこなう。  
+
+.  
+.  
+
 # Tips
 ## Lens
 `Lens`とは、タプルやリストやレコードに対しgetterやsetterを提供するものである。  
