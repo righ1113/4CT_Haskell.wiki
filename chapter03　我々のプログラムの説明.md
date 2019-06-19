@@ -4,7 +4,7 @@
 
 # ver0_src
 * C言語のソースから愚直にHaskellに移植したもの。  
-未完成のままver1_srcに移行する。
+* 未完成のままver1_srcに移行する。
 
 .  
 .  
@@ -12,6 +12,7 @@
 # ver1_src
 * 破壊的代入をやめて`Lens`を使う。  
 * かなり強引にrules7HS.txt, unavoidableHS.txtを読み込んでいる。  
+* これも未完成のままver2srcに移行する。
 
 .  
 .  
