@@ -45,7 +45,7 @@ myLoop f g acc (x:xs) = f acc x $ \acc' -> myLoop f g acc' xs
 
 * ver2srcで改良した。  
 ```haskell
-foldlCont :: (b -> a -> Cont r b) -> b -> [a] -> Cont r b
+foldlCont :: (b -> a -> ContT r m b) -> b -> [a] -> ContT r m b
 foldlCont = foldlM
 ```
 
