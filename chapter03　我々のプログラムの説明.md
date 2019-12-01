@@ -1,27 +1,39 @@
 
-.  
-.  
+<br />
+<br />
+<br />
 
 # ver0_src
 * C言語のソースから愚直にHaskellに移植したもの。  
 * 未完成のままver1_srcに移行する。
 
-.  
-.  
+<br />
+<br />
+<br />
 
 # ver1_src
 * 破壊的代入をやめて`Lens`を使う。  
 * かなり強引にrules7HS.txt, unavoidableHS.txtを読み込んでいる。  
 * これも未完成のままver2srcに移行する。
 
-.  
-.  
+<br />
+<br />
+<br />
 
 # ver2src
 * stackでおこなう。  
+* これも未完成のままver3srcに移行する。
 
-.  
-.  
+<br />
+<br />
+<br />
+
+# ver3src
+* miniEgisonを導入する。  
+
+<br />
+<br />
+<br />
 
 # Tips
 ## Lens
@@ -49,5 +61,6 @@ foldlCont :: (b -> a -> ContT r m b) -> b -> [a] -> ContT r m b
 foldlCont = foldlM
 ```
 
-.  
-.  
+<br />
+<br />
+<br />
