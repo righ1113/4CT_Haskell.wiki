@@ -30,6 +30,7 @@
 
 # ver3src
 * miniEgisonを導入する。  
+（現状`match`式を`if`式の代わりにしか使っていない）
 
 <br />
 <br />
