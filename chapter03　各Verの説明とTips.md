@@ -21,7 +21,7 @@
 <br />
 
 # ver2src
-* stackでおこなう。  
+* stackで開発する。  
 * これも未完成のままver3srcに移行する。
 
 <br />
@@ -31,6 +31,14 @@
 # ver3src
 * miniEgisonを導入する。  
 （現状`match`式を`if`式の代わりにしか使っていない）
+
+<br />
+<br />
+<br />
+
+# ver4src
+* モナド変換子を使う。  
+* ガードを多用する。  
 
 <br />
 <br />
@@ -61,6 +69,8 @@ myLoop f g acc (x:xs) = f acc x $ \acc' -> myLoop f g acc' xs
 foldlCont :: (b -> a -> ContT r m b) -> b -> [a] -> ContT r m b
 foldlCont = foldlM
 ```
+
+* ver4srcでは`MaybeT`を復活させた。  
 
 <br />
 <br />
