@@ -72,6 +72,11 @@ foldlCont = foldlM
 
 * ver4srcでは`MaybeT`を復活させた。  
 
+## `break`と`continue`
+Haskellには`break`や`continue`がない。以下を参考にした。  
+* 参考記事（新しいタブで開いてください）  
+<a href="https://qiita.com/vain0x/items/ddef84e3959dffe6a88d" target="_blank">break可能なループを書こう - 関数型プログラミングのテクニック - Qiita</a>  
+
 <br />
 <br />
 <br />
