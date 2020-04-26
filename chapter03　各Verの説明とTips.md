@@ -31,6 +31,7 @@
 # ver3src
 * miniEgisonを導入する。  
 （現状`match`式を`if`式の代わりにしか使っていない）
+* これも未完成のままver4srcに移行する。  
 
 <br />
 <br />
